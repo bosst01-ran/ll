@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Limang Hanay</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<div class="game">
+    <header>
+        <h1>Limang Hanay</h1>
+        <p>Use each digit once per row and column</p>
+    </header>
+
+    <div class="stats">
+        <div class="stat">
+            <span>TIME</span>
+            <strong id="time">60.0s</strong>
+        </div>
+        <div class="stat">
+            <span>MISTAKES</span>
+            <div class="dots">
+                <i class="dot"></i>
+                <i class="dot"></i>
+                <i class="dot"></i>
+            </div>
+        </div>
+    </div>
+
+    <div class="timer-bar"><div class="fill" id="fill"></div></div>
+
+    <div class="grid" id="grid"></div>
+
+    <div class="numbers">
+        <button class="key" data-n="1">1</button>
+        <button class="key" data-n="2">2</button>
+        <button class="key" data-n="3">3</button>
+        <button class="key" data-n="4">4</button>
+        <button class="key" data-n="5">5</button>
+    </div>
+
+    <div class="status" id="status">Select an empty square to begin.</div>
+
+    <button class="restart" id="restart">Play again</button>
+</div>
+
+</body>
+</html>
